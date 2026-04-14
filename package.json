@@ -1,0 +1,26 @@
+{
+  "name": "playwrightdemo",
+  "version": "1.0.0",
+  "description": "A scalable Playwright test automation framework built with TypeScript, implementing Page Object Model (POM), fixtures, reusable utilities, and test data management. Includes UI, API testing, and GitHub Actions for CI/CD execution.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shravanireddy996/PlaywrightDemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shravanireddy996/PlaywrightDemo/issues"
+  },
+  "homepage": "https://github.com/shravanireddy996/PlaywrightDemo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
